@@ -1,0 +1,18 @@
+# Environment
+.env
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Vector DB
+vector_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
